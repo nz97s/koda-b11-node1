@@ -1,5 +1,4 @@
 const fs = require("node:fs")
-const path = require("node:path")
 
 const nameMusic = ["Dua Lipa - Traning Season.mp3",
     "Dua Lipa - Nedw Rules.mp3",
@@ -19,11 +18,12 @@ const nameMusic = ["Dua Lipa - Traning Season.mp3",
 ]
 
 async function generateFile() {
-    for (let x = 0; x < nameMusic.length; x++) {
-    fs.writeFile(nameMusic[x],nameMusic[x],function(error) {
-        return error
+    nameMusic.forEach(nameSong => {
+            fs.writeFile(nameSong,nameSong,function(error) {
+            return error
+        })
     })
 }
-}
 
-generateFile().catch(console.error())
+generateFile().then(console.log("File successfully created!!!"))
+.catch(console.error())
