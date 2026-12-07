@@ -56,4 +56,5 @@ function generateFile() {
     })
 }
 
+generateFile()
 generateFileN()
