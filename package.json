@@ -1,0 +1,20 @@
+{
+  "name": "nodejs-1",
+  "version": "1.0.0",
+  "description": "Assigment 1 : Generate file music with build-in package",
+  "homepage": "https://github.com/nz97s/kdoa-b11-node1#readme",
+  "bugs": {
+    "url": "https://github.com/nz97s/kdoa-b11-node1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nz97s/kdoa-b11-node1.git"
+  },
+  "license": "ISC",
+  "author": "nz97s",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
