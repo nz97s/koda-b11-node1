@@ -17,13 +17,16 @@ const nameMusic = ["Dua Lipa - Traning Season.mp3",
     "A7X - Beast and The Harlot.mp3",
 ]
 
-async function generateFile() {
+function generateFile() {
     nameMusic.forEach(nameSong => {
             fs.writeFile(nameSong,nameSong,function(error) {
-            return error
+            if (error == null) {
+                console.log("File successfully created!!!!")
+            } else {
+                console.log("Creating file unsuccesfull!!!!")
+            }
         })
     })
 }
 
-generateFile().then(console.log("File successfully created!!!"))
-.catch(console.error())
+generateFile()
